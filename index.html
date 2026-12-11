@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MY GIFT💕</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="hearts-bg" class="hearts-background" aria-hidden="true"></div>
+
+
+  <section id="login-screen" class="login-screen">
+    <div class="heart-card">
+      <div class="avatar-wrapper">
+        <span class="avatar-heart">💖</span>
+      </div>
+      <h1 class="card-title">MY GIFT💕</h1>
+      <p class="card-subtitle">اكتبي PASSWORD عشان تفتحي الهدية</p>
+      <form id="login-form" class="login-form">
+        <label for="password-input" class="password-label">PASSWORD</label>
+        <input id="password-input" type="password" class="password-input" placeholder="••••" required />
+        <button type="submit" class="unlock-btn">OPEN💖</button>
+        <p id="error-msg" class="error-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- طبقة الورد -->
+  <div id="flowers-overlay" class="flowers-overlay hidden">
+    <canvas id="roses-canvas"></canvas>
+  </div>
+
+  <!-- شاشة الرسائل الأولى -->
+  <section id="story-screen" class="story-screen hidden">
+    <div class="letter-card">
+      <div id="letter-emoji" class="letter-emoji">💝</div>
+      <p id="typewriter-text" class="typewriter-text"></p>
+      <button type="button" id="next-btn" class="next-btn">التالي 💕</button>
+    </div>
+
+    <div class="mini-player">
+      <button type="button" id="play-pause-btn" class="play-btn">▶</button>
+      <span id="song-title" class="song-title">ASHAN HABEEBY//TUL8TE</span>
+      <span id="song-count" class="song-count">1/2</span>
+      <button type="button" id="next-song-btn" class="next-song-btn">⏭</button>
+      <audio id="story-music"></audio>
+    </div>
+  </section>
+
+  <!-- الصفحة الأخيرة: الأغنية والكلمات -->
+  <section id="final-page" class="final-page hidden">
+    <div class="video-style-card">
+      <div class="final-hearts-top">💕 💖 💕</div>
+      <h2 class="final-card-heading">WALA ASH WALA KAN✨</h2>
+      <div id="sequential-lines" class="sequential-lines"></div>
+    </div>
+  </section>
+
+  <!-- الصفحة الرومانسية الجديدة بعد انتهاء الأغنية -->
+  <section id="gift-page" class="gift-page hidden">
+    <div class="gift-card">
+      <div class="gift-emoji">💖</div>
+      <p id="gift-typewriter" class="gift-typewriter"></p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
